@@ -15,6 +15,7 @@
 :root{--blue:#00A651;--blue2:#007338;--sky:#e6f6ee;--yel:#ffc928;--red:#d6243b;--line:#e3e8f0;--ink:#0d1b33;--mute:#55627a;
  --st:max(env(safe-area-inset-top),var(--safe-area-inset-top,0px));--sb:max(env(safe-area-inset-bottom),var(--safe-area-inset-bottom,0px))}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
 html,body{margin:0;height:100%;background:#fff;color:var(--ink);font:16px/1.5 Roboto,system-ui,sans-serif;overscroll-behavior:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 #app{position:fixed;inset:0;display:flex;flex-direction:column;background:#fff}
@@ -104,7 +105,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 <div id="app"><div class="view" id="view"></div><nav class="tabs" id="tabs"></nav></div>
 <div class="toast" id="toast"></div>
 <div class="gate" id="gate" hidden></div>
-<script src="config.js?v=14"></script>
-<script src="app.js?v=14"></script>
+<script src="config.js?v=15"></script>
+<script src="app.js?v=15"></script>
 </body>
 </html>
