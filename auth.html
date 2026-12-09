@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Returning to Ackermans</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;background:#00A651;color:#fff;font:16px/1.5 Roboto,system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+a{display:inline-block;background:#fff;color:#0d1b33;text-decoration:none;font-weight:700;border-radius:14px;padding:14px 24px}
+p{margin:0;max-width:30em;opacity:.9}
+</style>
+</head>
+<body>
+<p id="msg">Signing you in…</p>
+<a id="go" href="#" hidden>Return to the Ackermans app</a>
+<script>
+// Hands Google's sign-in result straight to the app. Nothing is stored or sent anywhere else.
+(function () {
+  var frag = location.hash.slice(1) || location.search.slice(1);
+  history.replaceState(null, '', location.pathname);
+  var params = new URLSearchParams(frag), keep = new URLSearchParams();
+  ['id_token', 'state', 'error'].forEach(function (k) { if (params.get(k)) keep.set(k, params.get(k)); });
+  var msg = document.getElementById('msg'), go = document.getElementById('go');
+  if (!keep.toString()) { msg.textContent = 'Nothing to sign in with. Open the Ackermans app and tap Sign in with Google.'; return; }
+  var qs = keep.toString();
+  var intent = 'intent://auth?' + qs + '#Intent;scheme=za.co.hidden.ackermans;package=za.co.hidden.ackermans;end';
+  go.href = /Android/i.test(navigator.userAgent) ? intent : 'za.co.hidden.ackermans://auth?' + qs;
+  go.hidden = false;
+  msg.textContent = 'If the app does not open by itself, tap the button.';
+  location.replace(go.href);
+})();
+</script>
+</body>
+</html>
