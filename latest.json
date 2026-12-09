@@ -1,9 +1,9 @@
 {
-  "version": "10",
-  "url": "https://github.com/HiddenSA/ackermans-app-updates/releases/download/build-10/bundle-10.zip",
-  "checksum": "4c29c106e8c6809047ce44c0d681e742b7831793beb1e52e57f302ac54f9924d",
+  "version": "11",
+  "url": "https://github.com/HiddenSA/ackermans-app-updates/releases/download/build-11/bundle-11.zip",
+  "checksum": "e6e5fd66c1d62a66980c5eb758b6b674684530c369bb971fac569cabd0f032ac",
   "nativeVersion": "e516a22955e47ce1",
   "apkUrl": "https://github.com/HiddenSA/ackermans-app-updates/releases/latest/download/Ackermans-test.apk",
-  "commit": "caef3ad14b2f6b6954a3b00d8400d8b871bf910e",
-  "publishedAt": "2026-12-09T18:35:28.131Z"
+  "commit": "9626ff8d2e9e37dce8466c71faac6cdb6fd1fa9b",
+  "publishedAt": "2026-12-09T19:14:58.925Z"
 }
